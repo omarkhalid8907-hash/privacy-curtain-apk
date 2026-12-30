@@ -2,8 +2,11 @@
 
 تطبيق أندرويد خفيف يعمل على تعتيم جوانب الشاشة فوق جميع التطبيقات ولوحة المفاتيح لحماية خصوصيتك من المتلصصين أثناء الاستخدام أو الكتابة.
 
-## التحميل المباشر
-قم بتحميل أحدث ملف APK من قسم **Releases** (`PrivacyCurtain-v1.0.apk`) وثبّته على هاتفك الأندرويد.
+## التحميل المباشر على الهاتف
+اضغط على الرابط التالي لتحميل التطبيق مباشرة بصيغة APK:
+
+- **[تحميل PrivacyCurtain-v1.0.apk مباشرة](https://raw.githubusercontent.com/omarkhalid8907-hash/privacy-curtain-apk/main/downloads/PrivacyCurtain-v1.0.apk)**
+- *(أو افتح [صفحة الملف](https://github.com/omarkhalid8907-hash/privacy-curtain-apk/blob/main/downloads/PrivacyCurtain-v1.0.apk) واضغط زر Download)*
 
 ## المميزات
 - **4 أوضاع للتعتيم:** جناب فقط، إطار كامل (Vignette)، شريط قراءة قابل للسحب، شامل + جناب.
