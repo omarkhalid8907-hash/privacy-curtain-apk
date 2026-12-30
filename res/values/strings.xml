@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ستار الخصوصية</string>
+    <string name="notif_channel_name">خدمة ستار الخصوصية</string>
+    <string name="notif_channel_desc">التحكم السريع في تعتيم جوانب الشاشة وإيقافه</string>
+    <string name="notif_title_active">ستار الخصوصية مُفعّل</string>
+    <string name="notif_title_paused">ستار الخصوصية متوقف مؤقتاً</string>
+    <string name="notif_action_pause">إخفاء</string>
+    <string name="notif_action_resume">إظهار</string>
+    <string name="notif_action_mode">الوضع</string>
+    <string name="notif_action_stop">إيقاف</string>
+</resources>

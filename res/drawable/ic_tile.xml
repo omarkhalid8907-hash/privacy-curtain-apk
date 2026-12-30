@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Left darkened curtain bar -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M3,4h4v16h-4z" />
+    <!-- Right darkened curtain bar -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M17,4h4v16h-4z" />
+    <!-- Outer frame top & bottom -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M7,4h10v2h-10z M7,18h10v2h-10z" />
+    <!-- Center eye slit -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,9C9.8,9 8.2,10.5 7.5,12c0.7,1.5 2.3,3 4.5,3s3.8,-1.5 4.5,-3c-0.7,-1.5 -2.3,-3 -4.5,-3zM12,13.6c-0.9,0 -1.6,-0.7 -1.6,-1.6s0.7,-1.6 1.6,-1.6 1.6,0.7 1.6,1.6 -0.7,1.6 -1.6,1.6z" />
+</vector>
